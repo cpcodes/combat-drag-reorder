@@ -1,0 +1,4 @@
+.combat-tracker li.combatant[draggable="true"] { cursor: grab; }
+.combat-tracker li.combatant[draggable="true"]:active { cursor: grabbing; }
+.combat-tracker li.combatant.cdr-above { box-shadow: inset 0 3px 0 0 var(--color-warm-2, #e07b00); }
+.combat-tracker li.combatant.cdr-below { box-shadow: inset 0 -3px 0 0 var(--color-warm-2, #e07b00); }

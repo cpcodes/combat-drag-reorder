@@ -1,0 +1,16 @@
+{
+  "id": "combat-drag-reorder",
+  "title": "Combat Drag Reorder",
+  "description": "Drag a combatant in the Combat Tracker to reorder it — drop in the upper or lower half of another row to place it above/below, and the dragged combatant's initiative is set to the midpoint of its new neighbours (with sensible handling at the top and bottom of the list). Minimal, GM-only, zero dependencies. An independent reimplementation for Foundry v13/v14 of the drag-reorder feature from Asacolips' Combat Enhancements, which is not maintained for v14.",
+  "version": "1.0.0",
+  "authors": [{ "name": "cpcodes", "url": "https://github.com/cpcodes" }],
+  "compatibility": { "minimum": "13", "verified": "14" },
+  "esmodules": ["module.js"],
+  "styles": ["styles.css"],
+  "url": "https://github.com/cpcodes/combat-drag-reorder",
+  "manifest": "https://github.com/cpcodes/combat-drag-reorder/releases/latest/download/module.json",
+  "download": "https://github.com/cpcodes/combat-drag-reorder/releases/download/v1.0.0/module.zip",
+  "readme": "https://github.com/cpcodes/combat-drag-reorder#readme",
+  "bugs": "https://github.com/cpcodes/combat-drag-reorder/issues",
+  "license": "MIT"
+}
